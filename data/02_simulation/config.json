@@ -1,0 +1,21 @@
+{
+  "total": 240000,
+  "train": 192000,
+  "val": 24000,
+  "test": 24000,
+  "families": 36,
+  "policy": "18 retained original roots plus 18 new interpolated roots; TRAIN fixed roots and 1 degree phases; VAL/TEST perturb a ±0.1%, e ±0.0001, four angles ±0.05 deg",
+  "split": "original deterministic disjoint phase-pair hash buckets, 80/10/10",
+  "dtype": "float64",
+  "duration_s": [
+    20,
+    200
+  ],
+  "points": 40,
+  "noise_arcsec": 3,
+  "camera_altitude_km": 700,
+  "range_max_km": 10000,
+  "visibility": "original outward criterion",
+  "propagation": "same original 8 fixed-point iterations in FP64",
+  "test_protocol": "new 36-family test; original 18-family test unchanged"
+}

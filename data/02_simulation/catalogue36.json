@@ -1,0 +1,312 @@
+{
+  "orbits": [
+    {
+      "idx": 0,
+      "a": 12000,
+      "e": 0.01,
+      "i_deg": 2.0,
+      "raan_deg": 1.0,
+      "argp_deg": 10.0
+    },
+    {
+      "idx": 1,
+      "desc": "Galileo (MEO)",
+      "a": 12471,
+      "e": 0.02,
+      "i_deg": 4.0,
+      "raan_deg": 3.0,
+      "argp_deg": 30.0
+    },
+    {
+      "idx": 2,
+      "desc": "GEO",
+      "a": 12941,
+      "e": 0.03,
+      "i_deg": 6.0,
+      "raan_deg": 5.0,
+      "argp_deg": 50.0
+    },
+    {
+      "idx": 3,
+      "a": 13412,
+      "e": 0.04,
+      "i_deg": 8.0,
+      "raan_deg": 7.0,
+      "argp_deg": 70.0
+    },
+    {
+      "idx": 4,
+      "a": 13882,
+      "e": 0.05,
+      "i_deg": 10.0,
+      "raan_deg": 9.0,
+      "argp_deg": 90.0
+    },
+    {
+      "idx": 5,
+      "a": 14353,
+      "e": 0.06,
+      "i_deg": 12.0,
+      "raan_deg": 11.0,
+      "argp_deg": 110.0
+    },
+    {
+      "idx": 6,
+      "a": 14824,
+      "e": 0.07,
+      "i_deg": 14.0,
+      "raan_deg": 13.0,
+      "argp_deg": 130.0
+    },
+    {
+      "idx": 7,
+      "a": 15294,
+      "e": 0.08,
+      "i_deg": 16.0,
+      "raan_deg": 15.0,
+      "argp_deg": 150.0
+    },
+    {
+      "idx": 8,
+      "a": 15765,
+      "e": 0.09,
+      "i_deg": 18.0,
+      "raan_deg": 17.0,
+      "argp_deg": 170.0
+    },
+    {
+      "idx": 9,
+      "a": 16235,
+      "e": 0.1,
+      "i_deg": 20.0,
+      "raan_deg": 19.0,
+      "argp_deg": 190.0
+    },
+    {
+      "idx": 10,
+      "a": 16706,
+      "e": 0.11,
+      "i_deg": 22.0,
+      "raan_deg": 21.0,
+      "argp_deg": 210.0
+    },
+    {
+      "idx": 11,
+      "a": 17176,
+      "e": 0.12,
+      "i_deg": 24.0,
+      "raan_deg": 23.0,
+      "argp_deg": 230.0
+    },
+    {
+      "idx": 12,
+      "a": 17647,
+      "e": 0.13,
+      "i_deg": 26.0,
+      "raan_deg": 25.0,
+      "argp_deg": 250.0
+    },
+    {
+      "idx": 13,
+      "a": 18118,
+      "e": 0.14,
+      "i_deg": 28.0,
+      "raan_deg": 27.0,
+      "argp_deg": 270.0
+    },
+    {
+      "idx": 14,
+      "a": 18588,
+      "e": 0.15,
+      "i_deg": 30.0,
+      "raan_deg": 29.0,
+      "argp_deg": 290.0
+    },
+    {
+      "idx": 15,
+      "a": 19059,
+      "e": 0.16,
+      "i_deg": 1.0,
+      "raan_deg": 0.5,
+      "argp_deg": 310.0
+    },
+    {
+      "idx": 16,
+      "a": 19529,
+      "e": 0.17,
+      "i_deg": 3.0,
+      "raan_deg": 2.0,
+      "argp_deg": 330.0
+    },
+    {
+      "idx": 17,
+      "a": 20000,
+      "e": 0.18,
+      "i_deg": 5.0,
+      "raan_deg": 4.0,
+      "argp_deg": 350.0
+    },
+    {
+      "idx": 18,
+      "a": 12222.222222222223,
+      "e": 0.014718093890068422,
+      "i_deg": 2.9436187780136844,
+      "raan_deg": 1.9436187780136842,
+      "argp_deg": 19.43618778013684,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 19,
+      "a": 12666.666666666666,
+      "e": 0.02416312056737587,
+      "i_deg": 4.832624113475175,
+      "raan_deg": 3.8326241134751746,
+      "argp_deg": 38.32624113475175,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 20,
+      "a": 13111.111111111111,
+      "e": 0.03361170087284737,
+      "i_deg": 6.722340174569474,
+      "raan_deg": 5.722340174569474,
+      "argp_deg": 57.223401745694744,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 21,
+      "a": 13555.555555555555,
+      "e": 0.04305437352245861,
+      "i_deg": 8.610874704491723,
+      "raan_deg": 7.610874704491723,
+      "argp_deg": 76.10874704491722,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 22,
+      "a": 14000.0,
+      "e": 0.05250530785562633,
+      "i_deg": 10.501061571125266,
+      "raan_deg": 9.501061571125266,
+      "argp_deg": 95.01061571125265,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 23,
+      "a": 14444.444444444445,
+      "e": 0.06194149563576317,
+      "i_deg": 12.388299127152633,
+      "raan_deg": 11.388299127152633,
+      "argp_deg": 113.88299127152634,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 24,
+      "a": 14888.888888888889,
+      "e": 0.0713806146572104,
+      "i_deg": 14.27612293144208,
+      "raan_deg": 13.27612293144208,
+      "argp_deg": 132.7612293144208,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 25,
+      "a": 15333.333333333334,
+      "e": 0.08083510261854213,
+      "i_deg": 16.167020523708423,
+      "raan_deg": 15.167020523708425,
+      "argp_deg": 151.67020523708425,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 26,
+      "a": 15777.777777777777,
+      "e": 0.09027186761229314,
+      "i_deg": 18.054373522458626,
+      "raan_deg": 17.054373522458626,
+      "argp_deg": 170.54373522458627,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 27,
+      "a": 16222.222222222223,
+      "e": 0.09972813238770686,
+      "i_deg": 19.945626477541374,
+      "raan_deg": 18.945626477541374,
+      "argp_deg": 189.45626477541373,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 28,
+      "a": 16666.666666666668,
+      "e": 0.10916489738145792,
+      "i_deg": 21.832979476291584,
+      "raan_deg": 20.832979476291584,
+      "argp_deg": 208.32979476291584,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 29,
+      "a": 17111.11111111111,
+      "e": 0.11861938534278957,
+      "i_deg": 23.72387706855791,
+      "raan_deg": 22.72387706855791,
+      "argp_deg": 227.23877068557914,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 30,
+      "a": 17555.555555555555,
+      "e": 0.12805850436423682,
+      "i_deg": 25.611700872847365,
+      "raan_deg": 24.611700872847365,
+      "argp_deg": 246.11700872847365,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 31,
+      "a": 18000.0,
+      "e": 0.13749469214437368,
+      "i_deg": 27.498938428874734,
+      "raan_deg": 26.498938428874734,
+      "argp_deg": 264.9893842887474,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 32,
+      "a": 18444.444444444445,
+      "e": 0.1469456264775414,
+      "i_deg": 29.38912529550828,
+      "raan_deg": 28.38912529550828,
+      "argp_deg": 283.8912529550828,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 33,
+      "a": 18888.88888888889,
+      "e": 0.15638829912715266,
+      "i_deg": 11.473932531257272,
+      "raan_deg": 10.793347487614906,
+      "argp_deg": 302.7765982543053,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 34,
+      "a": 19333.333333333336,
+      "e": 0.16583687943262418,
+      "i_deg": 2.167375886524833,
+      "raan_deg": 1.3755319148936247,
+      "argp_deg": 321.6737588652483,
+      "construction": "interpolated root within original envelope"
+    },
+    {
+      "idx": 35,
+      "a": 19777.777777777777,
+      "e": 0.17528190610993158,
+      "i_deg": 4.056381221986316,
+      "raan_deg": 3.0563812219863156,
+      "argp_deg": 340.56381221986317,
+      "construction": "interpolated root within original envelope"
+    }
+  ]
+}
